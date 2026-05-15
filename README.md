@@ -13,6 +13,10 @@ A lightweight real-time face detection system using OpenCV for edge AI experimen
 - OpenCV
 - NumPy
 
+### No Mask Detection
+
+![No Mask Detection](SS/demo.png)
+
 ## Run
 
 ```bash
